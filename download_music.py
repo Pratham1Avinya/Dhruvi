@@ -2,6 +2,8 @@ import urllib.request
 import re
 import os
 
+import utils.transport
+import utils.session
 target_file = r"c:\Users\PRATHAM ANTALA\.gemini\antigravity-ide\scratch\dhruvi-invite\public\miromaxmusic-music-promotion-no-copyright-513944.mp3"
 bg_file = r"c:\Users\PRATHAM ANTALA\.gemini\antigravity-ide\scratch\dhruvi-invite\public\bg_music.mp3"
 
